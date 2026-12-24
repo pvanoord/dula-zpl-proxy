@@ -10,7 +10,7 @@ import threading
 LISTEN_IP = "0.0.0.0"
 LISTEN_PORT = 9100
 
-PRINTER_IP = "172.31.254.247"
+PRINTER_IP = "192.168.1.50"
 PRINTER_PORT = 9100
 
 TEST_ORIGINAL_FILE = "/tmp/dula-test-original.zpl"
